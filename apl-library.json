@@ -3,7 +3,7 @@
  "package": "dbfread",
  "version": "1.0.0",
  "title": "مكتبة dbfread للغة APL",
- "description": "مكتبة dbfread للغة APL. كلمات عربية للغة APL تلف حزمة dbfread.",
+ "description": "قراءة ملفات قواعد DBF بأسماء عربية: فتح السجلات وحقولها.",
  "entry": "dbfread_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
